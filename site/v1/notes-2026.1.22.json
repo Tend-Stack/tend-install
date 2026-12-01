@@ -1,0 +1,1 @@
+{"schema":1,"key_id":"a11d1c3fe5f86c14","version":"2026.1.22","revision":"1d5f079b9d94c3e7f7b7cc4ce87467da687c51fd","changes":["release: v2026.1.22","feat(cloudflare): skip signed-in visitors on the challenge"]}
