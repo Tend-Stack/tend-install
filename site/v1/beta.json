@@ -1,15 +1,15 @@
 {
   "channel": "beta",
-  "expires_at": 1798757882,
+  "expires_at": 1798784738,
   "image": "ghcr.io/tend-stack/tend-host",
-  "image_digest": "sha256:e5511b97ed20742445ba90c78e39ff0999dfaa72a53ea9c0a5cc04ab6a2acdc2",
+  "image_digest": "sha256:48a07f1bedfb8efa63e5d82b2026721de2091b9167a44b71dbd71cd5474de336",
   "installer_sha256": "0a4fb9db17df0ebc0b99dd6fd0b948dbd0ea8c5a24f0383c778534874a5c1ea9",
-  "installer_url": "https://get.tend.host/v1/install-panel-2026.1.22.sh",
+  "installer_url": "https://get.tend.host/v1/install-panel-2026.1.23.sh",
   "key_id": "a11d1c3fe5f86c14",
   "min_upgrade_from": "0.10.0",
   "platforms": ["linux/amd64", "linux/arm64"],
-  "published_at": 1796165882,
-  "revision": "1d5f079b9d94c3e7f7b7cc4ce87467da687c51fd",
+  "published_at": 1796192738,
+  "revision": "8327ea7a36914ac2c75681d1b0d1cde3994f3c54",
   "schema": 1,
-  "version": "2026.1.22"
+  "version": "2026.1.23"
 }

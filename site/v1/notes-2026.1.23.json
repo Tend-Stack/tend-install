@@ -1,0 +1,1 @@
+{"schema":1,"key_id":"a11d1c3fe5f86c14","version":"2026.1.23","revision":"8327ea7a36914ac2c75681d1b0d1cde3994f3c54","changes":["release: v2026.1.23","feat(domains): set_main_domain for Sprout and MCP","feat(apps): set an address as the app's main one"]}
