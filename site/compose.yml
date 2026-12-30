@@ -1,5 +1,5 @@
 # tend-compose-install: v1
-# Tend 2026.1.23. Start: docker compose up -d
+# Tend 2026.1.25. Start: docker compose up -d
 # Open: http://127.0.0.1:8787 (on a server: ssh -L 8787:127.0.0.1:8787 you@server)
 # Setup code: docker compose exec tend-host tend setup-code
 # Settings go in .env next to this file: TEND_PORT, TEND_BIND, TEND_DOMAIN, COMPOSE_PROFILES=https.
@@ -8,7 +8,7 @@ name: tend
 
 services:
   tend-host:
-    image: "${TEND_IMAGE:-ghcr.io/tend-stack/tend-host:2026.1.23@sha256:48a07f1bedfb8efa63e5d82b2026721de2091b9167a44b71dbd71cd5474de336}"
+    image: "${TEND_IMAGE:-ghcr.io/tend-stack/tend-host:2026.1.25@sha256:6c405f21884b4a2eb997a8462ee147c3d2c6d6d412da296beaa3f771648991d2}"
     container_name: tend-host
     restart: unless-stopped
     ports:
@@ -27,7 +27,7 @@ services:
       TEND_SEED_PANEL_ADDRESS: "${TEND_DOMAIN:-}"
       TEND_SELF_UPDATE_MODE: channel
       TEND_UPDATE_CHANNEL: "${TEND_UPDATE_CHANNEL:-stable}"
-      TEND_HOST_EXEC_IMAGE: "${TEND_IMAGE:-ghcr.io/tend-stack/tend-host:2026.1.23@sha256:48a07f1bedfb8efa63e5d82b2026721de2091b9167a44b71dbd71cd5474de336}"
+      TEND_HOST_EXEC_IMAGE: "${TEND_IMAGE:-ghcr.io/tend-stack/tend-host:2026.1.25@sha256:6c405f21884b4a2eb997a8462ee147c3d2c6d6d412da296beaa3f771648991d2}"
     volumes:
       - tend-data:/srv/data
       - /var/run/docker.sock:/var/run/docker.sock
